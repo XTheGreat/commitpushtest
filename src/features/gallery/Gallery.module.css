@@ -1,0 +1,36 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr));
+  gap: 1rem;
+}
+.tile { min-width: 0; overflow: hidden; }
+.thumbnail {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 0;
+  padding: 0;
+  cursor: zoom-in;
+  background: var(--tint);
+  overflow: hidden;
+}
+.thumbnail img, .photoFrame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.thumbnail:focus-visible { outline-offset: -.35rem; }
+.tileCaption { display: grid; gap: .35rem; padding: .85rem 1rem 1rem; }
+.tileCaption h2 { font-size: 1rem; }
+.tileCaption p { margin: 0; font-size: .85rem; color: var(--muted); }
+.tools { display: flex; align-items: center; gap: .45rem; margin-top: .3rem; }
+.lightbox { margin: 0; }
+.photoFrame {
+  display: grid;
+  place-items: center;
+  height: min(46dvh, 24rem);
+  overflow: hidden;
+  border-radius: 1rem;
+  touch-action: pan-y pinch-zoom;
+  background: var(--bg);
+}
+.photoFrame img { max-height: min(46dvh, 24rem); object-fit: contain; }
+.lightbox figcaption, .pager { display: flex; align-items: center; justify-content: space-between; gap: .7rem; margin-top: .75rem; }
+.pager { justify-content: center; }
+.pager span { min-width: 3.5rem; text-align: center; font-variant-numeric: tabular-nums; }

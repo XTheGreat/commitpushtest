@@ -1,0 +1,15 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import '@fontsource/poppins/latin-400.css'
+import '@fontsource/poppins/latin-500.css'
+import '@fontsource/poppins/latin-500-italic.css'
+import '@fontsource/poppins/latin-600.css'
+import '@fontsource/poppins/latin-700.css'
+import '@fontsource/nunito-sans/latin-300.css'
+import '@fontsource/nunito-sans/latin-400.css'
+import '@fontsource/nunito-sans/latin-600.css'
+import '@fontsource/bodoni-moda/latin-400.css'
+import './styles/base.module.css'
+import App from './App'
+
+createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)

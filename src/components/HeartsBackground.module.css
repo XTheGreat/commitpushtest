@@ -1,0 +1,2 @@
+.hearts { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; fill: var(--pink); }
+.hearts svg { position: absolute; height: auto; aspect-ratio: 1; }

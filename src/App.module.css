@@ -1,0 +1,10 @@
+.sheet { width: min(100%, calc(735 * var(--u))); margin-inline: auto; background: var(--bg); padding: max(env(safe-area-inset-top), var(--gutter)) var(--gutter) max(calc(28 * var(--u)), env(safe-area-inset-bottom)); min-height: 100dvh; overflow: clip; isolation: isolate; display: flex; flex-direction: column; gap: calc(13 * var(--u)); }
+.sheet > main { min-width: 0; }
+.page { flex: 1; }
+.skip { position: absolute; left: 0; top: 0; translate: 0 -150%; z-index: 20; background: var(--card); color: var(--plum); padding: 10px 16px; border-radius: var(--pill); }
+.skip:focus { left: var(--gutter); top: var(--gutter); translate: none; }
+@media (max-width: 900px) { .sheet { width: 100%; } }
+/* Home: a fixed-size poster (the original maximum size), zoomed down by usePosterFit. */
+.sheet.poster { --u: 1.3px; --gutter: calc(24 * var(--u)); --radius: calc(24 * var(--u)); --gap: calc(12 * var(--u)); width: calc(735 * var(--u)); flex: none; min-height: 0; margin: 0; }
+:global(html[data-poster]), :global(html[data-poster] body) { overflow: hidden; }
+:global(html[data-poster] #root) { display: flex; justify-content: center; align-items: center; height: 100vh; height: 100dvh; overflow: hidden; }

@@ -1,0 +1,66 @@
+:global(:root) {
+  --page: #f6d7e0;
+  --bg: #fdeef1;
+  --pink: #f27a9b;
+  --tint: #fbd3dd;
+  --card: #fff8fa;
+  --bd: #fbe3ea;
+  --plum: #5a3a44;
+  --white: #fff;
+  --accent-ink: #983b59;
+  --heading: #d25c80;
+  --muted: #765761;
+  --focus: #8c385b;
+  --lavender: #c9c3f2;
+  --vinyl: #4f2f37;
+  --vinyl-line: #79525d;
+  --wordmark: #f0b9c8;
+  --dots: #f8c9d5;
+  --dots-deep: #f4a9bc;
+  --glow: #fff;
+  --veil: rgb(63 31 45 / .38);
+  --shadow-ink: rgb(0 0 0 / .25);
+  --sh: 0 4px 4px var(--shadow-ink);
+  --text-shadow: 0 4px 4px rgb(0 0 0 / .2);
+  --overlay-shadow: 0 12px 40px rgb(90 58 68 / .18);
+  --font-title: Poppins, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-display: 'Bodoni Moda', Georgia, serif;
+  --radius: calc(24 * var(--u));
+  --pill: 999px;
+  --gap: calc(12 * var(--u));
+  --gutter: calc(24 * var(--u));
+  --u: clamp(1px, .136055vw, 1.3px);
+  --ease: 160ms ease;
+  color-scheme: light;
+  font-family: var(--font-body);
+  color: var(--plum);
+  background: var(--page);
+  accent-color: var(--accent-ink);
+}
+:global(:root[data-theme="dark"]) {
+  --page: #251820; --bg: #302128; --card: #412d37; --bd: #63414e; --plum: #ffeef3;
+  --tint: #674352; --pink: #e780a0; --accent-ink: #ffb5cd; --heading: #ff98b8; --muted: #dfc2cd;
+  --focus: #ffd6e6; --lavender: #8379a7; --wordmark: #593b49; --dots: #754a5a; --dots-deep: #976177;
+  --glow: #e8b6c6; --veil: rgb(12 7 12 / .66);
+  color-scheme: dark;
+}
+:global(*) { box-sizing: border-box; }
+:global(body) { margin: 0; min-width: 0; }
+:global(button), :global(input), :global(textarea), :global(select) { font: inherit; color: inherit; }
+:global(button), :global(a), :global(input), :global(select), :global(textarea) { -webkit-tap-highlight-color: transparent; }
+:global(button) { cursor: pointer; }
+:global(button:disabled) { cursor: default; }
+:global(button), :global(a) { transition: background-color var(--ease), box-shadow var(--ease), transform var(--ease), color var(--ease); }
+:global(button:enabled:active), :global(a:active) { transform: translateY(1px); }
+:global(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; }
+:global(a) { color: inherit; }
+:global(img) { display: block; max-width: 100%; }
+:global(svg) { vertical-align: middle; flex-shrink: 0; }
+:global(h1), :global(h2), :global(h3) { font-family: var(--font-title); }
+:global([hidden]) { display: none !important; }
+@media (max-width: 900px) { :global(:root) { --u: 1px; --gutter: 20px; } }
+@media (max-width: 600px) { :global(:root) { --gutter: 14px; } }
+@media (prefers-reduced-motion: reduce) {
+  :global(*), :global(*::before), :global(*::after) { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
